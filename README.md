@@ -5,12 +5,12 @@ A simple terminal word-guessing game where you pick a word length, type guesses,
 
 ## Difficulty Levels
 
-| Choice | Mode | Word Length | Word File |
+| Choice | Mode      | Word Length | Word File |
 | :--- | :--- | :--- | :--- |
-| 1 | Easy | 4 letters | `wordle4.txt` |
-| 2 | Medium | 5 letters | `wordle5.txt` |
-| 3 | Hard | 6 letters | `wordle6.txt` |
-| 4 | Extreme | 7 letters | `wordle7.txt` |
+| 1      | Easy      | 4 letters   | `wordle4.txt` |
+| 2      | Medium    | 5 letters   | `wordle5.txt` |
+| 3      | Hard      | 6 letters   | `wordle6.txt` |
+| 4      | Extreme   | 7 letters   | `wordle7.txt` |
 
 ## How to Play
 

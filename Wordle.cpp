@@ -6,7 +6,7 @@ int main()
 {
 	srand(time(NULL));
 	char guess[7], word[7], play[1];
-	int var1, var2=0, var3=0, var4[7]={0}, var5, var6, var7, var8, var9, random;
+	int var1, var2=0, var3=0, var4[7]={0}, var5, var6, var7, var8, var9, random, streak=0, pb=0;
 	FILE *file;
 	do
 	{
@@ -98,6 +98,11 @@ int main()
 			}
 			if(strcmp(guess,word)==0)
 			{
+				streak++;
+				if (streak>=pb)
+					{
+						pb=streak;
+					}
 				printf("\n\nYou guessed the word correctly!!!\n\n\n");
 				break;
 			}
@@ -110,6 +115,7 @@ int main()
 				if (var1==0)
 				{
 					printf("\n\nYou ran out of guesses. The word was %s, Better luck next time\n\n\n", word);
+					streak=0;
 					break;
 				}
 				var1--;
@@ -154,6 +160,8 @@ int main()
 				continue;
 			}
 		}
+		printf("You have a streak of: %d\n", streak);
+		printf("Your personal best is: %d\n\n", pb);
 		do 
 		{
 			var7=0;
@@ -185,4 +193,4 @@ int main()
 		while(var7!=0);
 	}
 	while (var8!=0);
-}	
+}

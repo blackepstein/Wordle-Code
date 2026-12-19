@@ -1,4 +1,4 @@
-```markdown
+```markdowN
 # Wordle CLI
 
 A simple terminal word-guessing game where you pick a word length, type guesses, and use letter hints to crack the hidden word.

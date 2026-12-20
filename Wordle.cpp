@@ -193,4 +193,6 @@ int main()
 		while(var7!=0);
 	}
 	while (var8!=0);
-}	
+}
+
+//reg add HKCU\Console /v VirtualTerminalLevel /t REG_DWORD /d 1 /f

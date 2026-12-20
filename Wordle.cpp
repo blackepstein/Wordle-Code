@@ -130,7 +130,7 @@ int main()
 							{
 								var2++;
 								var4[k]=1;
-								printf("The letter %c is in the right position on place %d\n", guess[j], j+1);
+								printf("The letter \033[1;32m%c\033[0m is in the right position on place %d\n", guess[j], j+1);
 								break;
 							}
 						}
@@ -142,7 +142,7 @@ int main()
 								{
 									var3++;
 									var4[k]=1;
-									printf("The letter %c on place %d is misplaced but is in the word somewhere else\n", guess[j], j+1);
+									printf("The letter \033[1;33m%c\033[0m on place %d is misplaced but is in the word somewhere else\n", guess[j], j+1);
 									break;
 								}
 							}
@@ -193,4 +193,4 @@ int main()
 		while(var7!=0);
 	}
 	while (var8!=0);
-}
+}	
